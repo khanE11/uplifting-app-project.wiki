@@ -1,1 +1,2 @@
-a: Our company name is Uplifting
+1a: Our company name is Uplifting
+1b: The goals of our project is to be a non-profit organization to help homeless people out in need with an a nationwide U.S app. Where a person can get the information of someone homeless and post it on the app. Where generous donors 
