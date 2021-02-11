@@ -1,3 +1,2 @@
 Please type here!
-Bill Gates
 Bill Gates is the successful businessman, philanthropist, and software developer that co-founded the Microsoft Corporation. He has all the skills we look for in a member of our board. On top of his success and skills, we admire his charity work when he founded the The Bill & Melinda Gates Foundation, which he runs with his wife, Melinda Gates, and fellow successful businessman, Warren Buffet. One of the goals of this organization is to reduce poverty in the world, which is similar to Uplifting's main goal, of helping the less fortunate to get back on their feet. There are many things we can learn from him and he can help our company in so many ways. It would be an honor for us to work with Bill Gates.
