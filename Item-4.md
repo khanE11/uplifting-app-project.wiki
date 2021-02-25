@@ -8,8 +8,6 @@ For the collaborating organizations and volunteers, we would ask them if thereâ€
 
 From there, the cycle will continue as the test gets bigger and bigger, till the release of the app once everything is concrete. Volunteers could send information of the homeless to the organizers, and we would continue to expand the scope of the impact.
 
-***
-
 # B. Priorities
 
 The first experiment we would prioritize is the creation of the app and the user experience. In order to get our app to be successful, we have to start from the bottom and get things like UI and UX done so itâ€™ll be easy for collaborating organizations and volunteers to use for its main purpose. Once we get feedback for the UI and the UX to make it concrete, we will then start beta testing.
