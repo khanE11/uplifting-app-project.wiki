@@ -1,1 +1,1 @@
-Adrian Delfin is one of the founders of Uplifting.
+Adrian Delfin is one of the founders of Uplifting. 
