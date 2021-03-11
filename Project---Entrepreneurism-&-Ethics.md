@@ -49,4 +49,17 @@ Objective: Increase Scope and Impact of the App
 > * Intrigue and inspire non-profit investors to donate to our cause.
 > * Expand our app throughout the United States.
 
+***
+
+### Slogan
+
+Delivering life-changing opportunities.
+
+***
+
+# Cultural Policy
+
+
+
+
 
