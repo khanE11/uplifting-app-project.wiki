@@ -3,6 +3,8 @@
 ### Company Name:
 * Uplifting
 
+***
+
 ### Long-Term Vision Statement:
 1. Goals:
 > The goals of our project is to be a non-profit organization to help homeless people out in need with a nationwide U.S app. Where a person can get the information of some homeless people in their area and post it on the app. Also other people who use the app can donate money through it to local homeless organizations to give to those people in their communities that need it.
@@ -13,8 +15,12 @@
 3. The purpose:
 > This company's mission is to help homeless people throughout the world, with a huge focus on crowdsourcing and the selfless of others. We believe that homelessness is a huge problem throughout the world, and we want to make it easier for them to get out of their situation. With the good hearts of others, we want to combat homelessness by any means. A simple deed of giving to sheltering and uplifting, we aim to make helping the ones who need it most, easier.
 
+***
+
 ### External Opportunities:
 > Some external opportunities that we plan on using is PayPal. We plan on partnering up with them to help us transfer money from donators to those in need. Another opportunity we would like to work with is UPS or any other delivery services that can transfer any items from donators to those in need. We would also like to partner up with any none profit organizations to use our app to spread the word of their organization.
+
+***
 
 ### Teams:
 
@@ -29,6 +35,8 @@
 
 * Jericho Imperial:
 > Jericho Imperial is one of the founders and developer of Uplifting Company and one of the social relations leaders of the company. Before getting involved into developing and founding Uplifted, he was a 2nd year student at California State University East Bay majoring in computer science. As one of the coders and developers for this company, he is dedicated to get this app out there to the improve the lives of the homeless. Jericho's previous work at Dicky's BBQ Pit revolved around customer service to ensure that customers got the best experience possible, and working and communicating with coworkers and managers to ensure the work around the workplace went smoothly.
+
+***
 
 ### Strategy
 > Our closest competitor is called the Homeless Resources app. Their app is to help the needy to find resources, but our app is to bring the resources to the needy. Looking at their reviews, there are some complaints that deal with lack of resources in areas not in the wet coast. Another of their faults is that they seem to not update their resources. So to better our strategy and not make the same mistake they have, our app’s goal is to increase the scope and impact of our app through out the United States through crowdsourcing.
