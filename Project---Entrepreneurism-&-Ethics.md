@@ -1,3 +1,10 @@
 # Business Plan
 
-Company Name: 
+Company Name 
+* Uplifting
+
+Long-Term Vision Statement:
+* Goals
+>* a
+
+
