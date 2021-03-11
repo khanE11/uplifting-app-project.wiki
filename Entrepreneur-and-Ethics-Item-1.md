@@ -6,3 +6,5 @@
 
 1(E): Our closest competitor is called the Homeless Resources app. Their app is to help the needy to find resources, but our app is to bring the resources to the needy. Looking at their reviews, there are some complaints that deal with lack of resources in areas not in the wet coast. Another of their faults is that they seem to not update their resources. So to better our strategy and not make the same mistake they have, our app’s goal is to increase the scope and impact of our app through out the United States through crowdsourcing.
 
+1(F): Delivering life-changing opportunities.
+
