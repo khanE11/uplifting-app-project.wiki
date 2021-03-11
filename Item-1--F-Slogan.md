@@ -1,1 +1,0 @@
-Delivering life-changing opportunities.
