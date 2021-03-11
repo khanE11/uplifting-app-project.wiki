@@ -1,1 +1,1 @@
-Welcome to the Homeless-uplifting-app-project wiki!
+Welcome to the Uplifting project wiki page!
