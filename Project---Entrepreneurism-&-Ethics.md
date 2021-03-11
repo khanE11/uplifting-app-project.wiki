@@ -1,4 +1,3 @@
-# Item 1: Business Plan
+# Business Plan
 
-## Company Name
-Uplifiting
+Company Name: 
