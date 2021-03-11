@@ -55,8 +55,6 @@ Objective: Increase Scope and Impact of the App
 
 Delivering life-changing opportunities.
 
-***
-
 # Cultural Policy
 
 
