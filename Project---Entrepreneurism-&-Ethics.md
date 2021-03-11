@@ -94,7 +94,7 @@ At Uplifting, our primary mission is to give out support for people who have unf
 
 ***
 
-# Board Members:
+### Board Members:
 1. Bill Gates
 > Bill Gates is the successful businessman, philanthropist, and software developer that co-founded the Microsoft Corporation. He has all the skills we look for in a member of our board. On top of his success and skills, we admire his charity work when he founded The Bill & Melinda Gates Foundation, which he runs with his wife, Melinda Gates, and fellow successful businessman, Warren Buffet. One of the goals of this organization is to reduce poverty in the world, which is similar to Uplifting's main goal, of helping the less fortunate to get back on their feet. There are many things we can learn from him and he can help our company in so many ways. It would be an honor for us to work with Bill Gates.
 
@@ -103,4 +103,20 @@ At Uplifting, our primary mission is to give out support for people who have unf
 
 3. Gail J. McGovern
 > One of the people that we want for our three board members is Gail J. McGovern. Gail J. McGovern is the CEO of the American Red Cross. She also held top management positions at AT&T and Fidelity investments. In addition, she is currently one of the board members at PayPal holdings. Also, she is a member of the board of trustees of John Hopkins University. The reason why we want her as one of our board members is that she has experience in this type of business/organization. She has experience with humanitarian aid as the American red cross goes around communities all over the U.S that provides emergency assistance, disaster relief, and disaster preparedness education. So, her being the CEO of humanitarian aid and being a board member of so many other major humanitarian aids would drastically help our company if she was a board member.
+
+# 4. Experimentation & Priorities
+
+### Experimentation:
+In order to reach most of our goals and to increase scope of our app, which is our strategy in terms of connections, popularity, and feedback, we would need to create our app first. In order to create our app, we would be using multiple development platforms such as Visual Studio and XCode, to create the app on Android and IOS. In order to create the app and get a feel for it, we will use Adobe apps to create the UI and UX of our app.
+
+For our first experiment, we would want other organizations that we will connect with to beta test our app with us (PayPal, UPS, Red Cross), along with other volunteers. To test our first Helping Hand, we will ask a homeless person if they would like to participate in our test with their consent. If they agreed, we would survey what they need during that time, and collaborate with our organizations to get the homeless what they need through crowdsourcing and charity by volunteer beta testers. During our test, we would gather feedback from volunteering beta testers, collaborating organizations, and the homeless to see how we can improve in anyway.
+
+For the collaborating organizations and volunteers, we would ask them if there’s anything that needs improvement, what would they change, and if there’s any faults within our app and collaborations. For the homeless, we would use their feedback as testimonials and ask them if the test helped them out. We would ask them if there’s anything that could of went better, whether it be communication, delivery, or helpfulness.
+
+From there, the cycle will continue as the test gets bigger and bigger, till the release of the app once everything is concrete. Volunteers could send information of the homeless to the organizers, and we would continue to expand the scope of the impact.
+
+***
+
+### Priorities:
+The first experiment we would prioritize is the creation of the app and the user experience. In order to get our app to be successful, we have to start from the bottom and get things like UI and UX done so it’ll be easy for collaborating organizations and volunteers to use for its main purpose. Once we get feedback for the UI and the UX to make it concrete, we will then start beta testing.
 
