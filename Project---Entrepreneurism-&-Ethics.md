@@ -38,7 +38,7 @@ Some external opportunities that we plan on using is PayPal. We plan on partneri
 
 ***
 
-### Strategy
+### Strategy:
 Our closest competitor is called the Homeless Resources app. Their app is to help the needy to find resources, but our app is to bring the resources to the needy. Looking at their reviews, there are some complaints that deal with lack of resources in areas not in the wet coast. Another of their faults is that they seem to not update their resources. So to better our strategy and not make the same mistake they have, our app’s goal is to increase the scope and impact of our app through out the United States through crowdsourcing.
 
 Objective: Increase Scope and Impact of the App
@@ -51,7 +51,7 @@ Objective: Increase Scope and Impact of the App
 
 ***
 
-### Slogan
+### Slogan:
 
 Delivering life-changing opportunities.
 
@@ -62,12 +62,12 @@ We want to be thought off as a company that thinks about homeless people during 
 
 ***
 
-### Motivation
+### Motivation:
 At Uplifting, our primary mission is to give out support for people who have unfortunate lives in the community. With all love and kindness, Uplifting always wants to give everyone in the community a second chance of life-changing. To all of the employees, we encourage you to give the best and fair service to the community with sympathy, to treat our colleagues with respect and kindness, and to condemn any discrimination activities that happened in our company. Since we give out community service, Uplifting's most concern is favoritism. We highly discourage and will not tolerate any kind of biased or discriminatory activities that happened at Uplifting. In order to bring humanity to the next level together, Uplifting needs everyone's voluntary consent upon those agreements.
 
 ***
 
-### Summary
+### Summary:
 1. Community
 2. Selflessness
 3. Opportunities
@@ -76,7 +76,7 @@ At Uplifting, our primary mission is to give out support for people who have unf
 
 # 3. Ethics Policy
 
-### Core Items
+### Core Items:
 1. Uphold the privacy of the needed.
 > We will protect and uphold the privacy of the needed. The information that is given to us will not be released to the public, it will be held by the organizations that help them and give them aid. We will notify those who are needed where their data is going, and how it’s being used, before putting them on the database to receive help.
 
