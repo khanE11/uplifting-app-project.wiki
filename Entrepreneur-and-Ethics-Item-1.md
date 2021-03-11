@@ -4,3 +4,5 @@
 
 1(C): Some external opportunities that we plan on using is PayPal. We plan on partnering up with them to help us transfer money from donators to those in need. Another opportunity we would like to work with is UPS or any other delivery services that can transfer any items from donators to those in need. We would also like to partner up with any none profit organizations to use our app to spread the word of their organization.
 
+1(E): Our closest competitor is called the Homeless Resources app. Their app is to help the needy to find resources, but our app is to bring the resources to the needy. Looking at their reviews, there are some complaints that deal with lack of resources in areas not in the wet coast. Another of their faults is that they seem to not update their resources. So to better our strategy and not make the same mistake they have, our app’s goal is to increase the scope and impact of our app through out the United States through crowdsourcing.
+
